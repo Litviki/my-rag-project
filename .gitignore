@@ -15,3 +15,12 @@ data/chroma/
 
 # Env
 .env
+
+# Vim swap files
+*.swp
+*.swo
+*.swn
+
+# Nano backup files (если есть)
+*~
+
