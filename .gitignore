@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# Data and DB
+data/raw/*
+!data/raw/.gitkeep
+data/chroma/
+
+# IDE
+.idea/
+.vscode/
+
+# Env
+.env
