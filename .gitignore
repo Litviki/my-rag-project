@@ -21,6 +21,7 @@ data/chroma/
 *.swo
 *.swn
 
+
 # Nano backup files (если есть)
 *~
 
