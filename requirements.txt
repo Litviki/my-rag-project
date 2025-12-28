@@ -10,3 +10,6 @@ pypdf==6.5.0
 python-dotenv==1.2.1
 streamlit==1.52.2
 tqdm==4.67.1
+langchain-chroma==1.1.0
+python-dotenv==1.2.1
+
